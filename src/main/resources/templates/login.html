@@ -10,8 +10,8 @@
             padding: 0;
         }
         body {
-            font-family: Arial, sans-serif;
-            background-color: #f0f2f5;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #f5f0eb;
             display: flex;
             justify-content: center;
             align-items: center;
@@ -20,52 +20,59 @@
         .card {
             background-color: #ffffff;
             padding: 40px;
-            border-radius: 8px;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(108, 166, 217, 0.12);
             width: 100%;
             max-width: 380px;
         }
         h2 {
             text-align: center;
             margin-bottom: 24px;
-            color: #333;
+            color: #2c2c2c;
+            font-weight: 600;
         }
         input {
             width: 100%;
             padding: 10px 12px;
             margin-bottom: 14px;
-            border: 1px solid #ccc;
-            border-radius: 4px;
+            border: 1px solid #e0d8d0;
+            border-radius: 6px;
             font-size: 14px;
+            transition: border-color 0.2s;
         }
         input:focus {
             outline: none;
-            border-color: #4a90e2;
+            border-color: #D4A0B0;
+            box-shadow: 0 0 0 3px rgba(212, 160, 176, 0.15);
         }
         button {
             width: 100%;
             padding: 10px;
-            background-color: #4a90e2;
+            background-color: #6CA6D9;
             color: white;
             border: none;
-            border-radius: 4px;
+            border-radius: 6px;
             font-size: 15px;
+            font-weight: 500;
             cursor: pointer;
+            transition: background-color 0.2s;
         }
         button:hover {
-            background-color: #357abd;
+            background-color: #4E8FC8;
         }
         .footer {
             text-align: center;
             margin-top: 20px;
             font-size: 14px;
-            color: #666;
+            color: #7a7a7a;
         }
         .footer a {
-            color: #4a90e2;
+            color: #D4A0B0;
             text-decoration: none;
+            font-weight: 500;
         }
         .footer a:hover {
+            color: #C08090;
             text-decoration: underline;
         }
     </style>
